@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""
+GenCodeLearnSpace – CLI to generate code snippets for learning.
+Author: OpenAI Contributor
+"""
+
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+from typing import Dict, Any
+
+# Directory where template JSON files are stored
+TEMPLATE_DIR = Path(__file__).parent / "templates"
+
+def load_template(language: str, name: str) -> Dict[str, Any]:
+    """
+    Load a template definition from a JSON file.
+    Expected path: templates/<language>/<name>.json
+    """
+    template_path = TEMPLATE_DIR / language / f"{name}.json"
+    if not template_path.is_file():
+        sys.exit(f"Template not found: {template_path}")
+    with open(template_path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+def render_template(template: Dict[str, Any], placeholders: Dict[str, str]) -> str:
+    """
+    Replace placeholders in the template's 'code' field.
+    Placeholders are denoted as {{key}} in the JSON.
+    """
+    code = template.get("code", "")
+    for key, value in placeholders.items():
+        code = code.replace(f"{{{{{key}}}}}", value)
+    return code
+
+def list_templates(language: str) -> None:
+    """Print available templates for the given language."""
+    lang_dir = TEMPLATE_DIR / language
+    if not lang_dir.is_dir():
+        sys.exit(f"No templates for language: {language}")
+    templates = [p.stem for p in lang_dir.glob("*.json")]
+    print(f"Available {language} templates:")
+    for tmpl in templates:
+        print(f"  - {tmpl}")
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="GenCodeLearnSpace – generate learning code snippets."
+    )
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    # Sub‑command: list
+    list_parser = subparsers.add_parser("list", help="List available templates")
+    list_parser.add_argument("--lang", required=True, help="Programming language")
+
+    # Sub‑command: generate
+    gen_parser = subparsers.add_parser("generate", help="Generate a code snippet")
+    gen_parser.add_argument("--lang", required=True, help="Programming language")
+    gen_parser.add_argument("--template", required=True, help="Template name")
+    gen_parser.add_argument(
+        "--output", help="File to write the generated code (defaults to stdout)"
+    )
+    gen_parser.add_argument(
+        "--var", action="append", default=[],
+        help="Placeholder variable in key=value form (e.g., name=MyApp)"
+    )
+    return parser.parse_args()
+
+def parse_placeholders(vars_list: list) -> Dict[str, str]:
+    """Convert list of key=value strings into a dictionary."""
+    placeholders = {}
+    for item in vars_list:
+        if "=" not in item:
+            sys.exit(f"Invalid placeholder format: {item}")
+        key, value = item.split("=", 1)
+        placeholders[key.strip()] = value.strip()
+    return placeholders
+
+def main() -> None:
+    args = parse_args()
+
+    if args.command == "list":
+        list_templates(args.lang)
+        return
+
+    # Command is 'generate'
+    placeholders = parse_placeholders(args.var)
+    template = load_template(args.lang, args.template)
+    code = render_template(template, placeholders)
+
+    if args.output:
+        out_path = Path(args.output)
+        out_path.write_text(code, encoding="utf-8")
+        print(f"Generated code written to {out_path}")
+    else:
+        print(code)
+
+if __name__ == "__main__":
+    main()
