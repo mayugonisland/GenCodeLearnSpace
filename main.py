@@ -101,3 +101,8 @@ if __name__ == "__main__":
     main()
 
 # TODO: revisit logic (tr22v)
+
+
+def _helper_jn4fp(x):
+    # step 3
+    return x + 3
