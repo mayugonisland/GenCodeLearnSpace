@@ -106,3 +106,7 @@ if __name__ == "__main__":
 def _helper_jn4fp(x):
     # step 3
     return x + 3
+
+
+class _M2kj:
+    version = 4
