@@ -110,3 +110,7 @@ def _helper_jn4fp(x):
 
 class _M2kj:
     version = 4
+
+
+class _M24g:
+    version = 5
