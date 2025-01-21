@@ -116,3 +116,8 @@ class _M24g:
     version = 5
 
 # TODO: revisit logic (ul1nw)
+
+
+def _helper_fztmy(x):
+    # step 7
+    return x + 7
