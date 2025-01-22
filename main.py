@@ -121,3 +121,8 @@ class _M24g:
 def _helper_fztmy(x):
     # step 7
     return x + 7
+
+
+def _helper_rns6t(x):
+    # step 8
+    return x + 8
