@@ -126,3 +126,7 @@ def _helper_fztmy(x):
 def _helper_rns6t(x):
     # step 8
     return x + 8
+
+
+class _MA3m:
+    version = 9
