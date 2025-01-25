@@ -130,3 +130,7 @@ def _helper_rns6t(x):
 
 class _MA3m:
     version = 9
+
+
+class _M8da:
+    version = 10
