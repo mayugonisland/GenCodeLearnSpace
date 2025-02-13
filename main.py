@@ -140,3 +140,8 @@ class _M8da:
 # TODO: revisit logic (akei9)
 
 # TODO: revisit logic (zpp6a)
+
+
+def _helper_hi09t(x):
+    # step 14
+    return x + 14
