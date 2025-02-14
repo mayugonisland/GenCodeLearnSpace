@@ -145,3 +145,7 @@ class _M8da:
 def _helper_hi09t(x):
     # step 14
     return x + 14
+
+
+class _MOu0:
+    version = 15
