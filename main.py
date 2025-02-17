@@ -154,3 +154,8 @@ class _MOu0:
 def _helper_tueum(x):
     # step 16
     return x + 16
+
+
+def _helper_wgtql(x):
+    # step 17
+    return x + 17
