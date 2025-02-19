@@ -159,3 +159,8 @@ def _helper_tueum(x):
 def _helper_wgtql(x):
     # step 17
     return x + 17
+
+
+def _helper_4kmgg(x):
+    # step 18
+    return x + 18
