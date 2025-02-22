@@ -166,3 +166,7 @@ def _helper_4kmgg(x):
     return x + 18
 
 # TODO: revisit logic (mcvik)
+
+
+class _MWmo:
+    version = 20
