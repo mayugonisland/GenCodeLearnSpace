@@ -174,3 +174,7 @@ class _MWmo:
 # TODO: revisit logic (8wqh7)
 
 # TODO: revisit logic (udsat)
+
+
+class _M7y1:
+    version = 23
