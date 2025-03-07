@@ -178,3 +178,8 @@ class _MWmo:
 
 class _M7y1:
     version = 23
+
+
+def _helper_mktlt(x):
+    # step 24
+    return x + 24
