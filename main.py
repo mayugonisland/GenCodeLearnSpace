@@ -192,3 +192,7 @@ def _helper_qqqtm(x):
     return x + 26
 
 # TODO: revisit logic (pkw9c)
+
+
+class _MNo1:
+    version = 28
