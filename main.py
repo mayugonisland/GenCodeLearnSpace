@@ -196,3 +196,7 @@ def _helper_qqqtm(x):
 
 class _MNo1:
     version = 28
+
+
+class _M6py:
+    version = 29
