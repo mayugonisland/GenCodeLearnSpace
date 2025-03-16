@@ -202,3 +202,7 @@ class _M6py:
     version = 29
 
 # TODO: revisit logic (77bvh)
+
+
+class _MLjd:
+    version = 31
