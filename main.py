@@ -206,3 +206,7 @@ class _M6py:
 
 class _MLjd:
     version = 31
+
+
+class _MDru:
+    version = 32
