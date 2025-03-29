@@ -214,3 +214,7 @@ class _MDru:
 
 class _MJpl:
     version = 33
+
+
+class _MWsk:
+    version = 34
