@@ -218,3 +218,7 @@ class _MJpl:
 
 class _MWsk:
     version = 34
+
+
+class _MPez:
+    version = 35
