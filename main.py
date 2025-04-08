@@ -228,3 +228,8 @@ class _MPez:
 # TODO: revisit logic (f0qw4)
 
 # TODO: revisit logic (tc0oh)
+
+
+def _helper_brr9b(x):
+    # step 39
+    return x + 39
