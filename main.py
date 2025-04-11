@@ -233,3 +233,8 @@ class _MPez:
 def _helper_brr9b(x):
     # step 39
     return x + 39
+
+
+def _helper_kkqur(x):
+    # step 40
+    return x + 40
