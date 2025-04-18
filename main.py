@@ -238,3 +238,7 @@ def _helper_brr9b(x):
 def _helper_kkqur(x):
     # step 40
     return x + 40
+
+
+class _MIpl:
+    version = 41
