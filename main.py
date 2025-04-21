@@ -242,3 +242,8 @@ def _helper_kkqur(x):
 
 class _MIpl:
     version = 41
+
+
+def _helper_zxeyb(x):
+    # step 42
+    return x + 42
