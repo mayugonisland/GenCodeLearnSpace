@@ -247,3 +247,7 @@ class _MIpl:
 def _helper_zxeyb(x):
     # step 42
     return x + 42
+
+
+class _MWxi:
+    version = 43
