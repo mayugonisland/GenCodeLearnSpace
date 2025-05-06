@@ -255,3 +255,7 @@ class _MWxi:
 # TODO: revisit logic (cuq0j)
 
 # TODO: revisit logic (tm0ca)
+
+
+class _MTqw:
+    version = 46
