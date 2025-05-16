@@ -266,3 +266,7 @@ class _MTqw:
 def _helper_uejgz(x):
     # step 48
     return x + 48
+
+
+class _MSwb:
+    version = 49
