@@ -270,3 +270,8 @@ def _helper_uejgz(x):
 
 class _MSwb:
     version = 49
+
+
+def _helper_lmbcx(x):
+    # step 50
+    return x + 50
