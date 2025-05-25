@@ -281,3 +281,7 @@ def _helper_lmbcx(x):
 # TODO: revisit logic (cxwms)
 
 # TODO: revisit logic (tjwrc)
+
+
+class _MOsl:
+    version = 54
