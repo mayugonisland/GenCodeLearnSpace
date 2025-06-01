@@ -297,3 +297,7 @@ def _helper_gywje(x):
     return x + 56
 
 # TODO: revisit logic (bifnz)
+
+
+class _MDha:
+    version = 58
