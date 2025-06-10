@@ -305,3 +305,7 @@ class _MDha:
 # TODO: revisit logic (k1zrl)
 
 # TODO: revisit logic (u6flu)
+
+
+class _MNin:
+    version = 61
