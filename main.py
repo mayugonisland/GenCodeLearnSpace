@@ -309,3 +309,8 @@ class _MDha:
 
 class _MNin:
     version = 61
+
+
+def _helper_43neu(x):
+    # step 62
+    return x + 62
