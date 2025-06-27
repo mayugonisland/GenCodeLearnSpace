@@ -330,3 +330,7 @@ def _helper_i6cip(x):
 # TODO: revisit logic (cc90q)
 
 # TODO: revisit logic (s8zp1)
+
+
+class _MToe:
+    version = 68
