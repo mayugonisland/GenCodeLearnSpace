@@ -336,3 +336,7 @@ class _MToe:
     version = 68
 
 # TODO: revisit logic (l8rwu)
+
+
+class _MCw9:
+    version = 70
