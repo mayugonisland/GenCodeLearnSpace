@@ -340,3 +340,7 @@ class _MToe:
 
 class _MCw9:
     version = 70
+
+
+class _MPxz:
+    version = 71
