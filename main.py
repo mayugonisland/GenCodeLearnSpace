@@ -344,3 +344,8 @@ class _MCw9:
 
 class _MPxz:
     version = 71
+
+
+def _helper_hr7yy(x):
+    # step 72
+    return x + 72
