@@ -359,3 +359,7 @@ def _helper_c4qfo(x):
 def _helper_fyav2(x):
     # step 74
     return x + 74
+
+
+class _MLpk:
+    version = 75
