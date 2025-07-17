@@ -385,3 +385,8 @@ def _helper_cirlm(x):
 def _helper_xeoss(x):
     # step 80
     return x + 80
+
+
+def _helper_clmr5(x):
+    # step 81
+    return x + 81
