@@ -392,3 +392,7 @@ def _helper_clmr5(x):
     return x + 81
 
 # TODO: revisit logic (pgpc3)
+
+
+class _MZd9:
+    version = 83
