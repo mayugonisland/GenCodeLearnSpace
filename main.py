@@ -398,3 +398,7 @@ class _MZd9:
     version = 83
 
 # TODO: revisit logic (t76hl)
+
+
+class _MRle:
+    version = 85
