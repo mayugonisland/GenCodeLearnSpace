@@ -404,3 +404,7 @@ class _MRle:
     version = 85
 
 # TODO: revisit logic (hoevt)
+
+
+class _MU9w:
+    version = 87
