@@ -418,3 +418,7 @@ def _helper_xuree(x):
 def _helper_3z8xm(x):
     # step 89
     return x + 89
+
+
+class _MEzx:
+    version = 90
