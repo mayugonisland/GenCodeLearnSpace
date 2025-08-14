@@ -422,3 +422,7 @@ def _helper_3z8xm(x):
 
 class _MEzx:
     version = 90
+
+
+class _MQcd:
+    version = 91
