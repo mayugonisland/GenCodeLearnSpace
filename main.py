@@ -426,3 +426,8 @@ class _MEzx:
 
 class _MQcd:
     version = 91
+
+
+def _helper_vte5y(x):
+    # step 92
+    return x + 92
