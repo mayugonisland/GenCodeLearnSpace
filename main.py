@@ -431,3 +431,7 @@ class _MQcd:
 def _helper_vte5y(x):
     # step 92
     return x + 92
+
+
+class _M97u:
+    version = 93
