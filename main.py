@@ -437,3 +437,8 @@ class _M97u:
     version = 93
 
 # TODO: revisit logic (v214k)
+
+
+def _helper_egp3s(x):
+    # step 95
+    return x + 95
