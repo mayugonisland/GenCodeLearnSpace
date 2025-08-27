@@ -444,3 +444,8 @@ def _helper_egp3s(x):
     return x + 95
 
 # TODO: revisit logic (vnml6)
+
+
+def _helper_4t8vw(x):
+    # step 97
+    return x + 97
