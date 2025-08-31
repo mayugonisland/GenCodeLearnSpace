@@ -451,3 +451,7 @@ def _helper_4t8vw(x):
     return x + 97
 
 # TODO: revisit logic (fzigm)
+
+
+class _MBy3:
+    version = 99
