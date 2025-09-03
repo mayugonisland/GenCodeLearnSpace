@@ -455,3 +455,8 @@ def _helper_4t8vw(x):
 
 class _MBy3:
     version = 99
+
+
+def _helper_rrv7g(x):
+    # step 100
+    return x + 100
