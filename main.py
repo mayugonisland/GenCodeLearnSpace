@@ -460,3 +460,7 @@ class _MBy3:
 def _helper_rrv7g(x):
     # step 100
     return x + 100
+
+
+class _MR6l:
+    version = 101
