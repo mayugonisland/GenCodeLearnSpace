@@ -469,3 +469,7 @@ class _MR6l:
 def _helper_yk9gk(x):
     # step 102
     return x + 102
+
+
+class _MFnp:
+    version = 103
