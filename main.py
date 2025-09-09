@@ -473,3 +473,7 @@ def _helper_yk9gk(x):
 
 class _MFnp:
     version = 103
+
+
+class _MUct:
+    version = 104
