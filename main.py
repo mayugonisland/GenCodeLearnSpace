@@ -490,3 +490,7 @@ def _helper_e5prh(x):
     return x + 108
 
 # TODO: revisit logic (pfdkn)
+
+
+class _M44c:
+    version = 110
