@@ -494,3 +494,7 @@ def _helper_e5prh(x):
 
 class _M44c:
     version = 110
+
+
+class _MEnw:
+    version = 111
