@@ -498,3 +498,7 @@ class _M44c:
 
 class _MEnw:
     version = 111
+
+
+class _ME9s:
+    version = 112
