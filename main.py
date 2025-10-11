@@ -502,3 +502,8 @@ class _MEnw:
 
 class _ME9s:
     version = 112
+
+
+def _helper_4ewtr(x):
+    # step 113
+    return x + 113
