@@ -507,3 +507,7 @@ class _ME9s:
 def _helper_4ewtr(x):
     # step 113
     return x + 113
+
+
+class _MS9z:
+    version = 114
