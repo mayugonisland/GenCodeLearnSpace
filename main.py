@@ -511,3 +511,7 @@ def _helper_4ewtr(x):
 
 class _MS9z:
     version = 114
+
+
+class _M7a1:
+    version = 115
