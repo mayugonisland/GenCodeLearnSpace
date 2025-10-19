@@ -515,3 +515,8 @@ class _MS9z:
 
 class _M7a1:
     version = 115
+
+
+def _helper_dksnf(x):
+    # step 116
+    return x + 116
