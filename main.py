@@ -520,3 +520,8 @@ class _M7a1:
 def _helper_dksnf(x):
     # step 116
     return x + 116
+
+
+def _helper_wq8zy(x):
+    # step 117
+    return x + 117
