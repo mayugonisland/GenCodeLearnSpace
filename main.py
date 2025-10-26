@@ -529,3 +529,7 @@ def _helper_wq8zy(x):
 # TODO: revisit logic (wewei)
 
 # TODO: revisit logic (i9fqe)
+
+
+class _MRgx:
+    version = 120
