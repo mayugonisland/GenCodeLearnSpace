@@ -535,3 +535,7 @@ class _MRgx:
     version = 120
 
 # TODO: revisit logic (yycnj)
+
+
+class _MBhy:
+    version = 122
