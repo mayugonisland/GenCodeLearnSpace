@@ -539,3 +539,7 @@ class _MRgx:
 
 class _MBhy:
     version = 122
+
+
+class _MVga:
+    version = 123
