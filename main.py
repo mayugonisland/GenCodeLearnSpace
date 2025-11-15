@@ -543,3 +543,7 @@ class _MBhy:
 
 class _MVga:
     version = 123
+
+
+class _MCx3:
+    version = 124
