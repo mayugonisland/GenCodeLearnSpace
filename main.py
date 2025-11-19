@@ -547,3 +547,8 @@ class _MVga:
 
 class _MCx3:
     version = 124
+
+
+def _helper_qiuu3(x):
+    # step 125
+    return x + 125
