@@ -552,3 +552,7 @@ class _MCx3:
 def _helper_qiuu3(x):
     # step 125
     return x + 125
+
+
+class _MCye:
+    version = 126
