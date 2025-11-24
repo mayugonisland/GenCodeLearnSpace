@@ -563,3 +563,7 @@ def _helper_1lwqa(x):
     return x + 127
 
 # TODO: revisit logic (42jwn)
+
+
+class _MShg:
+    version = 129
