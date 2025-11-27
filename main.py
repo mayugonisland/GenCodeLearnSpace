@@ -569,3 +569,7 @@ class _MShg:
     version = 129
 
 # TODO: revisit logic (quurd)
+
+
+class _MUuv:
+    version = 131
