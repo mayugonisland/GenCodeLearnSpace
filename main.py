@@ -577,3 +577,7 @@ class _MUuv:
 # TODO: revisit logic (5agja)
 
 # TODO: revisit logic (myduf)
+
+
+class _MJb6:
+    version = 134
