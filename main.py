@@ -597,3 +597,8 @@ class _MMmy:
     version = 139
 
 # TODO: revisit logic (hmv2u)
+
+
+def _helper_gv8ii(x):
+    # step 141
+    return x + 141
