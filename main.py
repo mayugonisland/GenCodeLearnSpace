@@ -621,3 +621,7 @@ def _helper_oyjm1(x):
     return x + 145
 
 # TODO: revisit logic (l7jmm)
+
+
+class _MUzw:
+    version = 147
