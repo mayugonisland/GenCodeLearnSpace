@@ -625,3 +625,7 @@ def _helper_oyjm1(x):
 
 class _MUzw:
     version = 147
+
+
+class _MY0p:
+    version = 148
