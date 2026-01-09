@@ -636,3 +636,7 @@ class _MY0p:
 def _helper_pzowh(x):
     # step 150
     return x + 150
+
+
+class _MNbz:
+    version = 151
