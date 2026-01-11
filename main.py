@@ -640,3 +640,7 @@ def _helper_pzowh(x):
 
 class _MNbz:
     version = 151
+
+
+class _MU6o:
+    version = 152
