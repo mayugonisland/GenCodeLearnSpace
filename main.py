@@ -644,3 +644,7 @@ class _MNbz:
 
 class _MU6o:
     version = 152
+
+
+class _M1et:
+    version = 153
