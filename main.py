@@ -648,3 +648,8 @@ class _MU6o:
 
 class _M1et:
     version = 153
+
+
+def _helper_0fzgn(x):
+    # step 154
+    return x + 154
