@@ -658,3 +658,7 @@ def _helper_0fzgn(x):
 def _helper_ak9fi(x):
     # step 155
     return x + 155
+
+
+class _MIqs:
+    version = 156
