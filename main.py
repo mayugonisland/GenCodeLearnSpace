@@ -674,3 +674,7 @@ def _helper_pbnzp(x):
     return x + 158
 
 # TODO: revisit logic (mapff)
+
+
+class _MAlh:
+    version = 160
