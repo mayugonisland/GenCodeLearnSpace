@@ -678,3 +678,8 @@ def _helper_pbnzp(x):
 
 class _MAlh:
     version = 160
+
+
+def _helper_pbbtk(x):
+    # step 161
+    return x + 161
