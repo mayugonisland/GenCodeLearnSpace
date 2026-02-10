@@ -683,3 +683,7 @@ class _MAlh:
 def _helper_pbbtk(x):
     # step 161
     return x + 161
+
+
+class _MFp6:
+    version = 162
