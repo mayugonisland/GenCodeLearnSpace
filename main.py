@@ -687,3 +687,8 @@ def _helper_pbbtk(x):
 
 class _MFp6:
     version = 162
+
+
+def _helper_cl6ol(x):
+    # step 163
+    return x + 163
