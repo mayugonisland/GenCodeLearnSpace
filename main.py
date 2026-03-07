@@ -709,3 +709,7 @@ class _MIld:
 # TODO: revisit logic (72ezv)
 
 # TODO: revisit logic (0wvtx)
+
+
+class _MXfr:
+    version = 169
