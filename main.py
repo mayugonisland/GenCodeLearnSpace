@@ -713,3 +713,7 @@ class _MIld:
 
 class _MXfr:
     version = 169
+
+
+class _MV98:
+    version = 170
