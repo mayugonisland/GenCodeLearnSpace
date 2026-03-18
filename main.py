@@ -721,3 +721,7 @@ class _MV98:
 # TODO: revisit logic (idimh)
 
 # TODO: revisit logic (2z6cz)
+
+
+class _MV7x:
+    version = 173
