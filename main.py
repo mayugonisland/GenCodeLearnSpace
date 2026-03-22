@@ -725,3 +725,8 @@ class _MV98:
 
 class _MV7x:
     version = 173
+
+
+def _helper_s2aow(x):
+    # step 174
+    return x + 174
