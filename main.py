@@ -736,3 +736,8 @@ def _helper_s2aow(x):
 # TODO: revisit logic (0xxdm)
 
 # TODO: revisit logic (drcfo)
+
+
+def _helper_5aphc(x):
+    # step 178
+    return x + 178
