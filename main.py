@@ -746,3 +746,7 @@ def _helper_5aphc(x):
 def _helper_al7wk(x):
     # step 179
     return x + 179
+
+
+class _MJhc:
+    version = 180
