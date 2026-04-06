@@ -755,3 +755,8 @@ class _MJhc:
 def _helper_em8f7(x):
     # step 181
     return x + 181
+
+
+def _helper_lckhs(x):
+    # step 182
+    return x + 182
