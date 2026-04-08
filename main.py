@@ -760,3 +760,7 @@ def _helper_em8f7(x):
 def _helper_lckhs(x):
     # step 182
     return x + 182
+
+
+class _MNgq:
+    version = 183
