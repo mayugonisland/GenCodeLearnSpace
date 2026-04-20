@@ -783,3 +783,7 @@ def _helper_oxcdr(x):
 def _helper_zbrxm(x):
     # step 188
     return x + 188
+
+
+class _MJct:
+    version = 189
