@@ -787,3 +787,7 @@ def _helper_zbrxm(x):
 
 class _MJct:
     version = 189
+
+
+class _MUvz:
+    version = 190
