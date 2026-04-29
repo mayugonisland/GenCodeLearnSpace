@@ -798,3 +798,7 @@ def _helper_uutxy(x):
     return x + 191
 
 # TODO: revisit logic (kpjhr)
+
+
+class _MJlb:
+    version = 193
