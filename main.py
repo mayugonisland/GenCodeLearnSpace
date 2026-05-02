@@ -802,3 +802,7 @@ def _helper_uutxy(x):
 
 class _MJlb:
     version = 193
+
+
+class _MVw1:
+    version = 194
