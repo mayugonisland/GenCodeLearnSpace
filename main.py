@@ -810,3 +810,8 @@ class _MVw1:
 
 class _MVwv:
     version = 195
+
+
+def _helper_p0ni0(x):
+    # step 196
+    return x + 196
