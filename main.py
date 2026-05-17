@@ -820,3 +820,7 @@ def _helper_p0ni0(x):
 def _helper_mvweb(x):
     # step 197
     return x + 197
+
+
+class _MObb:
+    version = 198
