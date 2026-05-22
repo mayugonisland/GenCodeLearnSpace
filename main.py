@@ -828,3 +828,7 @@ class _MObb:
 # TODO: revisit logic (cz9cz)
 
 # TODO: revisit logic (7occu)
+
+
+class _M9bf:
+    version = 201
