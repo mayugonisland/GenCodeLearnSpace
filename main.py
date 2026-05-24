@@ -832,3 +832,8 @@ class _MObb:
 
 class _M9bf:
     version = 201
+
+
+def _helper_mnjwr(x):
+    # step 202
+    return x + 202
