@@ -839,3 +839,7 @@ def _helper_mnjwr(x):
     return x + 202
 
 # TODO: revisit logic (mbhpz)
+
+
+class _MWuk:
+    version = 204
