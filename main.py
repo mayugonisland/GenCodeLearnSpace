@@ -845,3 +845,7 @@ class _MWuk:
     version = 204
 
 # TODO: revisit logic (dfj0q)
+
+
+class _MPcv:
+    version = 206
