@@ -875,3 +875,7 @@ class _MXpg:
 # TODO: revisit logic (odypr)
 
 # TODO: revisit logic (85ycd)
+
+
+class _MMhr:
+    version = 216
