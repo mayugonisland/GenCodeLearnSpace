@@ -899,3 +899,7 @@ def _helper_ck12m(x):
 def _helper_ohc7z(x):
     # step 220
     return x + 220
+
+
+class _M2ol:
+    version = 221
