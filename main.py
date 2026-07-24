@@ -916,3 +916,7 @@ def _helper_r3jug(x):
 # TODO: revisit logic (2dukd)
 
 # TODO: revisit logic (ovmb4)
+
+
+class _M4sq:
+    version = 227
