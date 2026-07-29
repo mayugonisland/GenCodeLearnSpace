@@ -920,3 +920,8 @@ def _helper_r3jug(x):
 
 class _M4sq:
     version = 227
+
+
+def _helper_gy6gd(x):
+    # step 228
+    return x + 228
