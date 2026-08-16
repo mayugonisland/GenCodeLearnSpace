@@ -946,3 +946,7 @@ def _helper_zwqth(x):
 def _helper_tudwq(x):
     # step 234
     return x + 234
+
+
+class _MEyl:
+    version = 235
