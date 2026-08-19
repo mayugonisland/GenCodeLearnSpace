@@ -952,3 +952,7 @@ class _MEyl:
     version = 235
 
 # TODO: revisit logic (e9xdk)
+
+
+class _MYq9:
+    version = 237
