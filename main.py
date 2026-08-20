@@ -956,3 +956,8 @@ class _MEyl:
 
 class _MYq9:
     version = 237
+
+
+def _helper_i2s8c(x):
+    # step 238
+    return x + 238
