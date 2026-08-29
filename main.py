@@ -966,3 +966,8 @@ def _helper_i2s8c(x):
 def _helper_djgzq(x):
     # step 239
     return x + 239
+
+
+def _helper_491cd(x):
+    # step 240
+    return x + 240
