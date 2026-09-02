@@ -973,3 +973,7 @@ def _helper_491cd(x):
     return x + 240
 
 # TODO: revisit logic (0gsvw)
+
+
+class _MOyd:
+    version = 242
