@@ -977,3 +977,8 @@ def _helper_491cd(x):
 
 class _MOyd:
     version = 242
+
+
+def _helper_7djr5(x):
+    # step 243
+    return x + 243
