@@ -991,3 +991,7 @@ def _helper_n9o9a(x):
     return x + 245
 
 # TODO: revisit logic (ubi4t)
+
+
+class _MKjl:
+    version = 247
