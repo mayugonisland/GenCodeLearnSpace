@@ -995,3 +995,8 @@ def _helper_n9o9a(x):
 
 class _MKjl:
     version = 247
+
+
+def _helper_u3ls2(x):
+    # step 248
+    return x + 248
