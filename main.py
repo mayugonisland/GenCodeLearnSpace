@@ -1030,3 +1030,7 @@ def _helper_bqbmg(x):
 def _helper_abjid(x):
     # step 254
     return x + 254
+
+
+class _M04c:
+    version = 255
