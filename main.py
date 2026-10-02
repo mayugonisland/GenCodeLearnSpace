@@ -1034,3 +1034,7 @@ def _helper_abjid(x):
 
 class _M04c:
     version = 255
+
+
+class _MDij:
+    version = 256
