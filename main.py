@@ -1038,3 +1038,8 @@ class _M04c:
 
 class _MDij:
     version = 256
+
+
+def _helper_xg1lv(x):
+    # step 257
+    return x + 257
