@@ -1045,3 +1045,7 @@ def _helper_xg1lv(x):
     return x + 257
 
 # TODO: revisit logic (19is1)
+
+
+class _MMhp:
+    version = 259
