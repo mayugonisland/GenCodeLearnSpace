@@ -1051,3 +1051,8 @@ class _MMhp:
     version = 259
 
 # TODO: revisit logic (dkuww)
+
+
+def _helper_q2f9j(x):
+    # step 261
+    return x + 261
