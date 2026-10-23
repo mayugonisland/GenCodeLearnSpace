@@ -1056,3 +1056,8 @@ class _MMhp:
 def _helper_q2f9j(x):
     # step 261
     return x + 261
+
+
+def _helper_7reir(x):
+    # step 262
+    return x + 262
