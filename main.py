@@ -1061,3 +1061,7 @@ def _helper_q2f9j(x):
 def _helper_7reir(x):
     # step 262
     return x + 262
+
+
+class _MEtv:
+    version = 263
