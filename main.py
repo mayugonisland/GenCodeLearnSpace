@@ -1077,3 +1077,8 @@ def _helper_8vzl6(x):
 def _helper_idj0t(x):
     # step 266
     return x + 266
+
+
+def _helper_nqdas(x):
+    # step 267
+    return x + 267
