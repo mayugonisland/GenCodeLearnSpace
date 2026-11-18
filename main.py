@@ -1084,3 +1084,7 @@ def _helper_nqdas(x):
     return x + 267
 
 # TODO: revisit logic (spvug)
+
+
+class _MR1r:
+    version = 269
