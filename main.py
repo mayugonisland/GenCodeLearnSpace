@@ -1092,3 +1092,7 @@ class _MR1r:
 # TODO: revisit logic (yckdl)
 
 # TODO: revisit logic (erlo0)
+
+
+class _MNss:
+    version = 272
