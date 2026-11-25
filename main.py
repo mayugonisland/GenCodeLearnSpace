@@ -1098,3 +1098,7 @@ class _MNss:
     version = 272
 
 # TODO: revisit logic (jqzud)
+
+
+class _MZkh:
+    version = 274
