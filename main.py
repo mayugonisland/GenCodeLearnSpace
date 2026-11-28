@@ -1102,3 +1102,7 @@ class _MNss:
 
 class _MZkh:
     version = 274
+
+
+class _M6bc:
+    version = 275
