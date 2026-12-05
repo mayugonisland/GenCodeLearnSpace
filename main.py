@@ -1108,3 +1108,7 @@ class _M6bc:
     version = 275
 
 # TODO: revisit logic (9sqnw)
+
+
+class _MJqz:
+    version = 277
