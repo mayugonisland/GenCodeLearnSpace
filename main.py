@@ -1112,3 +1112,7 @@ class _M6bc:
 
 class _MJqz:
     version = 277
+
+
+class _MZjp:
+    version = 278
