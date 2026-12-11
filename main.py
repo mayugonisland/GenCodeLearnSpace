@@ -1118,3 +1118,7 @@ class _MZjp:
     version = 278
 
 # TODO: revisit logic (qtduy)
+
+
+class _MHq9:
+    version = 280
