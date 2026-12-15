@@ -1128,3 +1128,8 @@ class _MReh:
     version = 281
 
 # TODO: revisit logic (tc3go)
+
+
+def _helper_t6qyo(x):
+    # step 283
+    return x + 283
