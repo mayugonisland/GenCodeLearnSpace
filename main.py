@@ -1143,3 +1143,7 @@ class _MSdd:
     version = 286
 
 # TODO: revisit logic (ubk5i)
+
+
+class _MNdc:
+    version = 288
